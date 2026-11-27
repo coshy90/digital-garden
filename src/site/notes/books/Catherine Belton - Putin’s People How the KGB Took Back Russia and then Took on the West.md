@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/books/catherine-belton-putin-s-people-how-the-kgb-took-back-russia-and-then-took-on-the-west/","title":"\"Putin’s People: How the KGB Took Back Russia and then Took on the West\""}
+{"dg-publish":true,"permalink":"/books/catherine-belton-putin-s-people-how-the-kgb-took-back-russia-and-then-took-on-the-west/","title":"\"Putin’s People: How the KGB Took Back Russia and then Took on the West\"","tags":["academic","crime","economy","history","journalism","politics","sociopolitical"]}
 ---
 
 [[Welcome to my digital garden\|Back to start page]]
@@ -13,7 +13,7 @@
 
 ## My thoughts & notable quotes
 
-Insert here
+Interesting premise about one of the undoubtedly most important people of our time. Sadly, told in a very dry way, often just in an unending assault of names and years. Would not recommend it as a first touch point with contemporary Russian history.
 
 ### Store description
 
