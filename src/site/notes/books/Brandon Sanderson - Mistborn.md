@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/books/brandon-sanderson-mistborn/","title":"\"Mistborn\""}
+{"dg-publish":true,"permalink":"/books/brandon-sanderson-mistborn/","title":"\"Mistborn\"","tags":["heist","Fantasy","friendship"]}
 ---
 
 [[Welcome to my digital garden\|Back to start page]]
@@ -13,7 +13,7 @@
 
 ## My thoughts & notable quotes
 
-Insert here
+Fantastic magic system and worldbuilding that makes everything extremely believable. Strong characters, interesting plot. Satisfying ending and good setup for the next book in the trilogy.
 
 ### Store description
 
