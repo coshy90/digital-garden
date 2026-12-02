@@ -12,7 +12,7 @@
 
 ## My thoughts & notable quotes
 
-Insert here
+Gorgeous exploration of family, trauma and generational interdependence.
 
 ### Store description
 
