@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/books/codex-obscurus/","title":"\"Codex Obscurus\""}
+{"dg-publish":true,"permalink":"/books/codex-obscurus/","title":"\"Codex Obscurus\"","tags":["art","creative","Fantasy","feminism","illustrations","magic","myth"]}
 ---
 
 [[Welcome to my digital garden\|Back to start page]]
@@ -10,10 +10,6 @@
 ![cover|150](http://books.google.com/books/content?id=W4J4zwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api)
 
 ## Codex Obscurus
-
-## My thoughts & notable quotes
-
-Insert here
 
 ### Store description
 
